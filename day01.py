@@ -19,4 +19,4 @@ if __name__=="__main__":
     path =sys.argv[1] if len(sys.argv)>1 else "inputs/day01.txt"
     data = parse(open(path).read())
     print("Part 1:", part1(data))
-    print("Part 2:", part2(data))
+    print("Part 2:", part2(data)) 
